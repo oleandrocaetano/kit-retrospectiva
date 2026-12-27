@@ -161,8 +161,11 @@ function midia(p) {
 
 function camera(p) {
   if (p.tipo !== 'foto' && p.tipo !== 'video') return;
-  const fim = p.zoom !== undefined ? Number(p.zoom) : p.tipo === 'foto' ? 1.06 : 1.03;
-  p.cam = { o: p.foco || [540, 860], s: [1, fim] };
+  // zoom: um número (tamanho no fim do plano) ou [início, fim], para o plano já começar ampliado
+  const z = p.zoom, padrao = p.tipo === 'foto' ? 1.06 : 1.03;
+  const s = Array.isArray(z) ? z.map(Number) : [1, z !== undefined ? Number(z) : padrao];
+  if (s.length !== 2 || !s.every(v => Number.isFinite(v) && v > 0)) falha(`O zoom do plano ${p.id} (${p.arquivo}) precisa ser um número, como 1.06, ou dois números, como [1.3, 1.34].`);
+  p.cam = { o: p.foco || [540, 860], s };
   const sel = `#${p.id}_z`, c = p.cam;
   st(sel, { transformOrigin: `${c.o[0]}px ${c.o[1]}px` }, 0);
   tw(sel, { scale: c.s[0] }, { scale: c.s[1], duration: p.w1 - p.w0, ease: 'none' }, p.w0);

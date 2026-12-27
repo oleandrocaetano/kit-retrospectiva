@@ -146,7 +146,7 @@ Campos de cada plano:
 | `enquadrar` | `cobrir` (preenche a tela e corta as sobras) ou `inteira` (aparece inteira sobre um fundo desfocado). Sem ele: em pé cobre, deitada ou quadrada aparece inteira. |
 | `posicao` | Para `cobrir`: `[x, y]` de 0 a 1, qual parte da imagem fica na tela. Padrão `[0.5, 0.4]`. Use `[0.5, 0.2]` para subir a imagem (mostrar mais da parte de cima). |
 | `foco` | `[x, y]` em pixels da tela (1080 x 1920): o centro do leve zoom da câmera e o ponto onde as entradas de mergulho, lente e clarão entram. Ponha no rosto ou no assunto. |
-| `zoom` | Tamanho no fim do plano (padrão 1,06 para foto e 1,03 para vídeo; 1 deixa parado). |
+| `zoom` | Tamanho no fim do plano (padrão 1,06 para foto e 1,03 para vídeo; 1 deixa parado). Com dois números, `[início, fim]`, o plano já começa ampliado: serve para tirar da tela uma legenda ou um texto do próprio post que bata no selo, na tarja ou na faixa. Exemplo: `[1.3, 1.34]` com `foco` `[540, 1300]` tira da tela o que estava acima de uns 300 px. |
 | `escala` | Só para a entrada `mergulho`: quanto a câmera entra no plano anterior (padrão 5). |
 
 O primeiro plano do primeiro bloco aparece no mural da abertura: a câmera mergulha nele. O último plano do último bloco vira um quadrinho do mural no fecho. Escolha imagens fortes para esses dois lugares.
@@ -177,5 +177,6 @@ Se a entrada pedida não couber, o `montar` avisa e troca por outra.
 - **A música acaba antes do vídeo:** use uma música mais longa, diminua `musica.inicio_segundos`, ou encurte o vídeo (menos meses ou meses com `duracao` 0,5).
 - **O render avisa que falta espaço (ou para com "Low disk space"):** o motor de render exige mais de 1 GB livre no disco do kit e no da pasta temporária, e o kit confere isso antes de começar. Mostre à pessoa quanto liberar; não apague nada dela por conta própria. As partes já prontas são reaproveitadas.
 - **O render trava ou fica muito lento:** feche outros programas, use `render.segundos_por_parte` 10, mantenha `render.processos` 1. Para conferir rápido, `npm run renderizar -- --rascunho`.
+- **Texto do post batendo no selo, na tarja ou na faixa de manchetes:** muitos posts já trazem legenda ou arte com texto. Escolha outro `inicio` pela tira de quadros, troque o plano, ou use `zoom` com dois números e `foco` longe do texto para tirá-lo da tela. Confira com `npm run quadros -- --em <segundo>`.
 - **Uma parte falha duas vezes:** rode `npm run renderizar` de novo; as partes prontas são reaproveitadas.
 - **Trecho preto no vídeo pronto:** o motor de render avisa que páginas com muitos efeitos de desfoque às vezes saem com quadros pretos (não aconteceu no teste do kit). Confira o trecho com `npm run quadros -- --em <segundo>`. Se ele aparece certo na conferência, apague em `trabalho/partes` só a parte daquele trecho e rode `npm run renderizar` de novo: só ela é refeita.
