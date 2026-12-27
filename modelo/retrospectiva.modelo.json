@@ -1,0 +1,51 @@
+{
+  "_leia": "Tudo o que é seu na retrospectiva fica neste arquivo. Copie para retrospectiva.json (na pasta do kit) e preencha. A explicação de cada campo está em CLAUDE.md, na parte 'O arquivo de configuração'.",
+  "perfil": "@seuperfil",
+  "pasta_material": "material",
+  "ano": 2026,
+  "cores": {
+    "fundo": "#0B0B16",
+    "painel": "#1A1A2E",
+    "texto": "#F8F5F0",
+    "destaque": "#E85D04",
+    "destaque_claro": "#F4A261"
+  },
+  "abertura": {
+    "linha": "RETROSPECTIVA",
+    "gancho": ["Meu ano", "em um minuto"],
+    "vinheta": "Fica até o fim"
+  },
+  "selo": "RETROSPECTIVA 2026",
+  "rotulo_manchetes": "MANCHETES",
+  "meses": [
+    {
+      "mes": 1,
+      "nome": "JANEIRO",
+      "tema": "COMEÇO",
+      "fala": "Em janeiro, comecei uma coisa nova.",
+      "manchete": "JANEIRO, UMA COISA NOVA",
+      "duracao": 1,
+      "planos": [
+        { "arquivo": "material/01-janeiro/sua-foto.jpg", "foco": [540, 760] },
+        { "arquivo": "material/01-janeiro/seu-video.mp4", "inicio": 2.5 }
+      ]
+    }
+  ],
+  "fecho": {
+    "contador": { "numero": 12, "antes": "FORAM", "depois": "MESES" },
+    "frase": "E cada um deles",
+    "destaque": ["valeu a pena."],
+    "assinatura": "Obrigado por estar aqui"
+  },
+  "chamada": {
+    "acima": "Comenta",
+    "palavra": "EU QUERO",
+    "abaixo": "que eu te conto como fiz a minha.",
+    "final": ["Até o ano que vem.", "@seuperfil"]
+  },
+  "ritmo": { "segundos_por_mes": 4, "usar_batida": true },
+  "musica": { "arquivo": "musica/sua-musica.mp3", "inicio_segundos": "auto", "volume_db": -3 },
+  "sons": { "ligados": true, "volume_db": 0 },
+  "render": { "qualidade": "standard", "segundos_por_parte": 15, "processos": 1 },
+  "capa": { "segundo": null }
+}

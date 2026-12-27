@@ -1,0 +1,9 @@
+Pasta da música
+
+Ponha aqui uma música (mp3, m4a, wav...), de preferência com 80 segundos ou mais.
+Use uma música que você tem direito de usar: a sua, uma comprada com licença
+ou uma de biblioteca livre. Músicas de artistas conhecidos podem ser silenciadas
+ou bloqueadas pelas redes sociais.
+
+O kit mede o andamento da música para os cortes caírem na batida.
+Deixe só um arquivo aqui, ou escreva qual usar em musica.arquivo no retrospectiva.json.

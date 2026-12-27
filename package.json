@@ -1,0 +1,27 @@
+{
+  "name": "kit-retrospectiva",
+  "version": "1.0.0",
+  "description": "Monte a retrospectiva do seu ano em vídeo vertical com um agente de IA no seu computador.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Leandro Caetano (@oleandrocaetano)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "navegador": "node scripts/navegador.mjs",
+    "ler": "node scripts/ler-material.mjs",
+    "musica": "node scripts/medir-musica.mjs",
+    "preparar": "node scripts/preparar.mjs",
+    "montar": "node scripts/montar.mjs",
+    "quadros": "node scripts/quadros.mjs",
+    "renderizar": "node scripts/renderizar.mjs",
+    "exemplo": "node scripts/gerar-exemplo.mjs"
+  },
+  "dependencies": {
+    "gsap": "3.14.2",
+    "hyperframes": "0.7.109"
+  }
+}

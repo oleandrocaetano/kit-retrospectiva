@@ -1,0 +1,20 @@
+# o que é seu fica só no seu computador
+material/*/*
+!material/*/LEIA.txt
+musica/*
+!musica/LEIA.txt
+retrospectiva.json
+
+# arquivos gerados pelo kit
+trabalho/
+video/
+saida/
+exemplo/
+
+# instalação
+node_modules/
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
