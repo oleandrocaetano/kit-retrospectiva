@@ -3,6 +3,7 @@ material/*/*
 !material/*/LEIA.txt
 musica/*
 !musica/LEIA.txt
+!musica/a-new-years-promise.mp3
 retrospectiva.json
 
 # arquivos gerados pelo kit

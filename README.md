@@ -76,7 +76,7 @@ Se você preferir, pode pedir ao agente para fazer os passos 2 a 4 por você.
 ## Passo a passo
 
 1. **Ponha o seu material** nas pastas `material/01-janeiro` até `material/12-dezembro`. De 2 a 6 fotos ou vídeos curtos por mês é o ideal. Material em pé (vertical) fica melhor. Pode deixar um mês vazio: o agente pergunta.
-2. **Ponha uma música** na pasta `musica/` (um arquivo só, de preferência com 80 segundos ou mais). Use uma música que você tem direito de usar.
+2. **Escolha a música.** O kit já vem com uma em `musica/`: "A New Year's Promise", de Leandro Caetano, criada com IA, que você pode usar no seu vídeo. Para usar outra, troque o arquivo (um só na pasta, de preferência com 80 segundos ou mais) por uma música que você tem direito de usar.
 3. **Abra o agente na pasta do kit.** No aplicativo Claude, aba Code, escolha a pasta do kit. No terminal, entre na pasta e rode `claude` ou `codex`.
 4. **Peça:** "monta a minha retrospectiva".
 5. **Responda às perguntas** do agente: o que foi cada mês, o seu @, a frase de abertura, o fecho.

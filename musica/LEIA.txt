@@ -1,6 +1,11 @@
 Pasta da música
 
-Ponha aqui uma música (mp3, m4a, wav...), de preferência com 80 segundos ou mais.
+O kit já vem com uma música: a-new-years-promise.mp3 ("A New Year's Promise", de Leandro Caetano,
+criada com IA). Você pode usar no vídeo que montar com o kit. Se quiser dar o crédito, é
+"Música: A New Year's Promise, de @oleandrocaetano".
+
+Para usar outra, apague esse arquivo e ponha aqui a sua (mp3, m4a, wav...), de preferência
+com 80 segundos ou mais.
 Use uma música que você tem direito de usar: a sua, uma comprada com licença
 ou uma de biblioteca livre. Músicas de artistas conhecidos podem ser silenciadas
 ou bloqueadas pelas redes sociais.
