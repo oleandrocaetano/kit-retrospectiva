@@ -6,7 +6,7 @@ O vídeo tem abertura com um mural das suas fotos, o ano virando, um mergulho no
 
 ## Antes de tudo: você precisa de um agente de IA no computador
 
-Este kit **não funciona no ChatGPT gratuito** nem em nenhum chat aberto no navegador. Ele precisa de um agente de IA instalado no seu computador, que consiga abrir as pastas, olhar as imagens e rodar os programas do kit. Hoje isso pede uma **assinatura paga**. O kit foi escrito para agentes desse tipo, como o Claude Code, da Anthropic, e o Codex, da OpenAI: eles leem as instruções do kit nos arquivos `CLAUDE.md` e `AGENTS.md`.
+O kit completo **não roda no ChatGPT gratuito** nem em nenhum chat aberto no navegador. Num teste pelo navegador do celular, o ChatGPT gratuito chegou a montar uma versão simples do vídeo, mas sem rodar o kit e sem o modelo dele. Para o vídeo deste kit, você precisa de um agente de IA instalado no seu computador, que consiga abrir as pastas, olhar as imagens e rodar os programas do kit. Hoje isso pede uma **assinatura paga**. O kit foi escrito para agentes desse tipo, como o Claude Code, da Anthropic, e o Codex, da OpenAI: eles leem as instruções do kit nos arquivos `CLAUDE.md` e `AGENTS.md`.
 
 **Até agora, só os scripts foram testados:** eles rodaram no Windows 10 com Node.js 26 e ffmpeg. O fluxo pela conversa com o agente e os sistemas Mac e Linux ainda não foram testados. Veja a seção "O que já foi testado", perto do fim.
 
@@ -140,6 +140,8 @@ Tudo o que é seu (textos, cores, música, duração) fica num arquivo só: `ret
 
 **Testado:** os scripts do kit, do `npm run verificar` ao `npm run renderizar`, com o material de exemplo (`npm run exemplo`). Rodaram num notebook com Windows 10, 8 GB de memória, Node.js 26.13, ffmpeg 9.1, HyperFrames 0.7.109 e GSAP 3.14.2. O resultado foi um vídeo completo de 76 segundos, em 9 minutos de render.
 
+**Testado também:** o ChatGPT gratuito, pelo navegador do celular, montou uma versão simples do vídeo. Ele não rodou os scripts do kit, então o resultado não tem o modelo do kit.
+
 **Ainda não testado:**
 
 - o fluxo pela conversa com o agente, de "monta a minha retrospectiva" até o vídeo, em qualquer agente;
@@ -151,9 +153,10 @@ Se algo der errado, abra uma issue com o seu sistema, as versões (`node --versi
 
 ## Licenças
 
-- O código e os textos do kit: licença MIT (arquivo `LICENSE`). O MIT vale só para o código e os textos do kit, não para as fontes nem para as bibliotecas abaixo.
+- O código e os textos do kit: licença MIT (arquivo `LICENSE`). O MIT vale só para o código e os textos do kit, não para as fontes, a música nem as bibliotecas abaixo.
 - As fontes Montserrat e Inter, na pasta `fontes/`: SIL Open Font License 1.1 (arquivo `fontes/OFL.txt`).
 - [HyperFrames](https://www.npmjs.com/package/hyperframes), que desenha e grava os quadros: licença Apache 2.0. Vem pelo `npm install`, não está no repositório.
 - [GSAP](https://gsap.com), que faz as animações: é gratuito sob a licença própria dele ([gsap.com/standard-license](https://gsap.com/standard-license)). Vem pelo `npm install`, não está no repositório.
 - Os efeitos sonoros são sintetizados pelo próprio kit na hora. Nenhum arquivo de som de terceiros vem junto.
-- A música e as fotos são suas: o kit não traz nenhuma.
+- A música que vem em `musica/`, "A New Year's Promise", é de Leandro Caetano (@oleandrocaetano), criada com IA num plano pago do Suno. Você pode usá-la nos vídeos que montar com o kit.
+- As fotos são suas: o kit não traz nenhuma.
